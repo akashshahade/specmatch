@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { MessageCircle, X, Send, Bot, RotateCcw, Minus } from "lucide-react";
+import { MessageCircle, X, Send, Bot, RotateCcw, Minus, Sparkles } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { DotsLoader } from "@/components/ui/loaders";
 import { Tooltip } from "@/components/ui/tooltip";
