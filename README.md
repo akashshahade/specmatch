@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SpecMatch
 
-## Getting Started
+SpecMatch helps tender engineers compare vendor offers against technical specifications, clause by clause, with every conclusion traceable back to a cited page and quote in the source document.
 
-First, run the development server:
+## What it does
+
+- **Structured comparison** — upload a specification and one or more vendor offers, and review them side by side as individual requirements rather than raw pages of text.
+- **Traceable verdicts** — every requirement is marked as complies, superior, deviates, not stated, assertion only, needs review, or not applicable. Nothing is inferred without a citation back to the source document.
+- **Evidence on demand** — click any verdict to see the exact clause and quoted text it was decided from, instead of taking a conclusion on faith.
+- **Vendor reports and exports** — generate a shareable compliance report per vendor, and export results to PDF, Excel, or JSON.
+
+## Tech stack
+
+- [Next.js](https://nextjs.org) (App Router) with React and TypeScript
+- Tailwind CSS for styling
+- Recharts for charts
+- react-pdf / @react-pdf/renderer and ExcelJS for document rendering and exports
+
+## Getting started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser. The app auto-reloads as you edit files under `src/`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Build the app for production |
+| `npm run start` | Run the production build |
+| `npm run lint` | Lint the codebase |
+| `npm run gen:exports` | Regenerate the demo export fixtures |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+  app/            Routes (App Router), grouped by area: home, vendors, projects, reports, exports, settings
+  components/     UI building blocks — app shell, workspace, evidence, report, and shared primitives
+  data/           Demo fixtures used in the sample walkthrough
+  lib/            Shared utilities and app state
+public/
+  demo-docs/      Sample vendor offer and specification documents
+  demo-exports/   Sample generated reports (PDF, Excel, JSON)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Status
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is an early-stage demo build. Authentication is currently a placeholder, and data is backed by local fixtures rather than a production database.
