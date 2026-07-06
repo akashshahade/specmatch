@@ -1,0 +1,308 @@
+{
+  "generatedBy": "SpecMatch Demo-1.0",
+  "date": "6 July 2026",
+  "project": {
+    "id": "demo",
+    "title": "BARC Triplex Pump — Motor Package",
+    "subject": "motor"
+  },
+  "specification": {
+    "file": "BARC_Tender.pdf",
+    "title": "BARC Triplex Pump specification",
+    "pages": 25
+  },
+  "vendor": {
+    "name": "Shakti Electricals & Engineering Co.",
+    "document": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+    "revision": "Rev 1"
+  },
+  "outcome": {
+    "code": "not_acceptable",
+    "label": "Not acceptable as-is"
+  },
+  "distribution": {
+    "complies": 3,
+    "deviates": 6,
+    "needs_review": 2,
+    "not_stated": 2
+  },
+  "requirements": [
+    {
+      "id": "R1",
+      "parameter": "motor_rated_output",
+      "category": "Electrical",
+      "requirement": "Motor kW rating: 110% of maximum pump kW requirement considering 120% of rated flow",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 2(b)",
+        "verbatim": "kW/ HP rating : Should be 110% of maximum kW/HP Requirement of the pump considering 120 % of the flow corresponding to rated discharge pressure."
+      },
+      "offered": "18.5 kW",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.1",
+        "verbatim": "Rated output: 18.5 kW, 415 V, 50 Hz, 4 pole, 1470 rpm, from our standard range."
+      },
+      "verdict": "deviates",
+      "note": "Below the 110%-rule rating (≈22 kW required under same assumption)",
+      "assumption": null
+    },
+    {
+      "id": "R2",
+      "parameter": "efficiency_class",
+      "category": "Electrical",
+      "requirement": "Efficiency IE3 minimum",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 2(g)",
+        "verbatim": "Efficiency : IE3 minimum"
+      },
+      "offered": "IE3, 91.2%",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.2",
+        "verbatim": "Efficiency class: IE3 as per IS 12615. Full load efficiency 91.2 percent."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R3",
+      "parameter": "enclosure_protection",
+      "category": "Mechanical/Construction",
+      "requirement": "TEFC enclosure, degree of protection IP55",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 4",
+        "verbatim": "Degree of protection : TEFC, IP-55"
+      },
+      "offered": "TEFC IP54",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.3",
+        "verbatim": "Enclosure: totally enclosed fan cooled, degree of protection IP54."
+      },
+      "verdict": "deviates",
+      "note": "IP54 < IP55",
+      "assumption": null
+    },
+    {
+      "id": "R4",
+      "parameter": "terminal_box_protection",
+      "category": "Mechanical/Construction",
+      "requirement": "Terminal box protection equal to or better than IP66",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 19,
+        "clause": "Section B 4.6",
+        "verbatim": "Terminal boxes should be totally water proof and protection should be equal to or better than IP 66."
+      },
+      "offered": "IP55 sheet steel",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.4",
+        "verbatim": "Terminal box: sheet steel terminal box, degree of protection IP55, top mounted."
+      },
+      "verdict": "deviates",
+      "note": "IP55 < IP66",
+      "assumption": null
+    },
+    {
+      "id": "R5",
+      "parameter": "insulation_temp_rise",
+      "category": "Thermal",
+      "requirement": "Class F insulation; temperature rise limited to Class B",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 19,
+        "clause": "Section B 4.5",
+        "verbatim": "Motor shall be provided with Class F insulation except when stated otherwise. However the temperature rise of windings should be limited to those for Class-B for normal operation."
+      },
+      "offered": "Class F / rise Class F",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.5",
+        "verbatim": "Insulation: Class F insulation. Temperature rise within Class F limits at rated output."
+      },
+      "verdict": "deviates",
+      "note": "Rise not limited to Class B",
+      "assumption": null
+    },
+    {
+      "id": "R6",
+      "parameter": "starting_current",
+      "category": "Electrical",
+      "requirement": "Starting current not to exceed 6× full load current (DOL)",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 9(c)",
+        "verbatim": "Maximum starting current : Not to exceed 6 times of the rated full load current under DOL starting"
+      },
+      "offered": "7.0 × FLC",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.6",
+        "verbatim": "Starting current: 7.0 times full load current at DOL starting."
+      },
+      "verdict": "deviates",
+      "note": "7.0 > 6.0",
+      "assumption": null
+    },
+    {
+      "id": "R7",
+      "parameter": "supply_variation",
+      "category": "Electrical",
+      "requirement": "415 V ± 10%; sustained combined voltage+frequency variation 10% (arithmetic addition)",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 17,
+        "clause": "Section B 3.1",
+        "verbatim": "Rated voltage and its variation 415 V ± 10% at 50 Hz. Sustained Combined variation of frequency and voltage (arithmetic addition) 10 %"
+      },
+      "offered": "±10% V, ±5% Hz only",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.7",
+        "verbatim": "Supply: suitable for 415 V plus/minus 10 percent, 50 Hz plus/minus 5 percent."
+      },
+      "verdict": "needs_review",
+      "note": "Combined variation not addressed",
+      "assumption": null
+    },
+    {
+      "id": "R8",
+      "parameter": "design_ambient",
+      "category": "Thermal",
+      "requirement": "Suitable for ambient up to 50 °C",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 17,
+        "clause": "Section B 3.1",
+        "verbatim": "Ambient temperature at the location of motor 10 to 50 °C"
+      },
+      "offered": "45 °C",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.8",
+        "verbatim": "Design ambient temperature: 45 deg C, altitude up to 1000 m."
+      },
+      "verdict": "deviates",
+      "note": "Below required 50 °C",
+      "assumption": null
+    },
+    {
+      "id": "R9",
+      "parameter": "duty",
+      "category": "Operational",
+      "requirement": "S1 continuous duty",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 6",
+        "verbatim": "Duty (whether any service Factor intended) : Yes, S1, Continuous"
+      },
+      "offered": "S1",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.9",
+        "verbatim": "Duty: S1 continuous duty."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R10",
+      "parameter": "winding_thermostat",
+      "category": "Mechanical/Construction",
+      "requirement": "Stator winding thermostat, one per phase",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 5,
+        "clause": "Section A 3.7(A)",
+        "verbatim": "Thermostat on stator winding for protection against overheating in each phase."
+      },
+      "offered": "—",
+      "offerCitation": null,
+      "verdict": "not_stated",
+      "note": "Thermostat never mentioned; silence is not compliance",
+      "assumption": null
+    },
+    {
+      "id": "R11",
+      "parameter": "bearing_type",
+      "category": "Mechanical/Construction",
+      "requirement": "Antifriction bearing type",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 15",
+        "verbatim": "Bearing type : antifriction"
+      },
+      "offered": "Ball bearings, reputed make",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.11",
+        "verbatim": "Bearings: ball bearings at both ends, grease lubricated, of reputed make."
+      },
+      "verdict": "complies",
+      "note": "Ball bearings are antifriction type; make/model not specified (noted)",
+      "assumption": null
+    },
+    {
+      "id": "R12",
+      "parameter": "vibration",
+      "category": "Operational",
+      "requirement": "Vibration limit as per ISO 10816",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 16",
+        "verbatim": "Vibration limit : as per ISO 10816"
+      },
+      "offered": "— (noise figure only)",
+      "offerCitation": null,
+      "verdict": "not_stated",
+      "note": "Vibration per ISO 10816 not addressed",
+      "assumption": null
+    },
+    {
+      "id": "R13",
+      "parameter": "painting",
+      "category": "Mechanical/Construction",
+      "requirement": "One coat primer + two coats paint per industrial standard and site condition",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 20,
+        "clause": "Section B 5",
+        "verbatim": "treated with one coat of primer and finished with two coats of paint as per the industrial standard and as per the site condition."
+      },
+      "offered": "Synthetic enamel, standard shade",
+      "offerCitation": {
+        "file": "Shakti_Electricals_Quotation_SE-200L-4.pdf",
+        "page": 1,
+        "clause": "2.13",
+        "verbatim": "Painting: synthetic enamel paint, manufacturer standard shade (Siemens grey)."
+      },
+      "verdict": "needs_review",
+      "note": "Enamel offered; suitability for site condition to be confirmed",
+      "assumption": null
+    }
+  ],
+  "signoff": "Reviewed by: ______ · SpecMatch surfaces evidence; the engineer signs the bid."
+}

@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+/* ============================================================
+   SpecMatch — design tokens (from DESIGN-notion.md, binding)
+   Warm paper canvas, near-black Inter, one confident blue.
+   ============================================================ */
+
+:root {
+  /* Brand & accent */
+  --color-primary: #0075de;
+  --color-primary-active: #005bab;
+  --color-secondary: #213183;
+  --color-on-primary: #ffffff;
+
+  /* Surface */
+  --color-canvas: #ffffff;
+  --color-canvas-soft: #f6f5f4;
+  --color-surface: #ffffff;
+  --color-hairline: #e6e6e6;
+
+  /* Ink */
+  --color-ink: #000000;
+  --color-ink-secondary: #31302e;
+  --color-ink-muted: #615d59;
+  --color-ink-faint: #a39e98;
+
+  /* Sticker palette (decorative + status) */
+  --color-accent-sky: #62aef0;
+  --color-accent-purple: #d6b6f6;
+  --color-accent-purple-deep: #391c57;
+  --color-accent-pink: #ff64c8;
+  --color-accent-orange: #dd5b00;
+  --color-accent-orange-deep: #793400;
+  --color-accent-teal: #2a9d99;
+  --color-accent-green: #1aae39;
+  --color-accent-brown: #523410;
+
+  /* Demo pill amber (quiet) */
+  --color-amber: #b45309;
+  --color-amber-soft: #fef3e2;
+
+  /* Verdict semantics (tints derived from the sticker palette) */
+  --verdict-complies: #1aae39;
+  --verdict-complies-soft: #eafaee;
+  --verdict-superior: #2a9d99;
+  --verdict-superior-soft: #e5f5f4;
+  --verdict-deviates: #c2410c;
+  --verdict-deviates-soft: #fdeee5;
+  --verdict-not-stated: #615d59;
+  --verdict-not-stated-soft: #f1efee;
+  --verdict-assertion: #6b3fa0;
+  --verdict-assertion-soft: #f3ecfb;
+  --verdict-review: #b45309;
+  --verdict-review-soft: #fdf3e3;
+  --verdict-na: #a39e98;
+  --verdict-na-soft: #f4f3f2;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Elevation (Notion barely-there stacks) */
+  --shadow-soft: 0 0.175px 1.04px rgba(0, 0, 0, 0.01), 0 0.8px 2.9px rgba(0, 0, 0, 0.02),
+    0 2px 7.8px rgba(0, 0, 0, 0.027), 0 4px 18px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 0.6px 1.8px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.03),
+    0 8px 20px rgba(0, 0, 0, 0.04), 0 23px 52px rgba(0, 0, 0, 0.05);
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-active: var(--color-primary-active);
+  --color-secondary: var(--color-secondary);
+  --color-on-primary: var(--color-on-primary);
+
+  --color-canvas: var(--color-canvas);
+  --color-canvas-soft: var(--color-canvas-soft);
+  --color-surface: var(--color-surface);
+  --color-hairline: var(--color-hairline);
+
+  --color-ink: var(--color-ink);
+  --color-ink-secondary: var(--color-ink-secondary);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-ink-faint: var(--color-ink-faint);
+
+  --color-accent-sky: var(--color-accent-sky);
+  --color-accent-purple: var(--color-accent-purple);
+  --color-accent-purple-deep: var(--color-accent-purple-deep);
+  --color-accent-pink: var(--color-accent-pink);
+  --color-accent-orange: var(--color-accent-orange);
+  --color-accent-orange-deep: var(--color-accent-orange-deep);
+  --color-accent-teal: var(--color-accent-teal);
+  --color-accent-green: var(--color-accent-green);
+  --color-accent-brown: var(--color-accent-brown);
+
+  --color-amber: var(--color-amber);
+  --color-amber-soft: var(--color-amber-soft);
+
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+
+  --font-sans: var(--font-inter), Inter, -apple-system, system-ui, "Segoe UI", Helvetica, Arial,
+    sans-serif;
+}
+
+* {
+  border-color: var(--color-hairline);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background: var(--color-canvas-soft);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "lnum" 1;
+}
+
+/* Notion type scale — explicit negative tracking */
+.t-display-1 { font-size: 64px; font-weight: 700; line-height: 1; letter-spacing: -2.125px; }
+.t-display-2 { font-size: 54px; font-weight: 700; line-height: 1.04; letter-spacing: -1.875px; }
+.t-heading-1 { font-size: 33px; font-weight: 700; line-height: 1.15; letter-spacing: -0.8px; }
+.t-heading-2 { font-size: 23px; font-weight: 700; line-height: 1.25; letter-spacing: -0.5px; }
+.t-heading-3 { font-size: 19px; font-weight: 700; line-height: 1.3; letter-spacing: -0.25px; }
+.t-title    { font-size: 20px; font-weight: 600; line-height: 1.4; letter-spacing: -0.125px; }
+.t-body-md  { font-size: 16px; font-weight: 400; line-height: 1.5; }
+.t-body-sm  { font-size: 15px; font-weight: 400; line-height: 1.33; }
+.t-button   { font-size: 16px; font-weight: 500; line-height: 1.5; }
+.t-caption  { font-size: 14px; font-weight: 400; line-height: 1.43; }
+.t-eyebrow  { font-size: 12px; font-weight: 600; line-height: 1.33; letter-spacing: 0.125px; text-transform: uppercase; }
+
+.shadow-soft { box-shadow: var(--shadow-soft); }
+.shadow-elevated { box-shadow: var(--shadow-elevated); }
+
+/* Scrollbar (quiet) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #dcdad7; border-radius: 9999px; border: 3px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: #c7c4c0; background-clip: content-box; }
+
+/* ============================================================
+   Animations — animated loaders / micro-motion
+   ============================================================ */
+@keyframes sm-spin { to { transform: rotate(360deg); } }
+@keyframes sm-pulse-soft { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@keyframes sm-shimmer { 100% { transform: translateX(100%); } }
+@keyframes sm-fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes sm-scale-in { 0% { transform: scale(1.15); } 100% { transform: scale(1); } }
+@keyframes sm-bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes sm-dot-bounce { 0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; } 40% { transform: scale(1); opacity: 1; } }
+@keyframes sm-ring { 0% { stroke-dashoffset: 250; } 100% { stroke-dashoffset: 40; } }
+@keyframes sm-drawer-in { from { transform: translateX(24px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes sm-overlay-in { from { opacity: 0; } to { opacity: 1; } }
+
+.animate-fade-up { animation: sm-fade-up 0.4s ease both; }
+.animate-scale-in { animation: sm-scale-in 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-overlay-in { animation: sm-overlay-in 0.2s ease both; }
+.animate-drawer-in { animation: sm-drawer-in 0.28s cubic-bezier(0.16, 1, 0.3, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

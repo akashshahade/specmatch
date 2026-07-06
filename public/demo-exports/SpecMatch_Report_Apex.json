@@ -1,0 +1,316 @@
+{
+  "generatedBy": "SpecMatch Demo-1.0",
+  "date": "6 July 2026",
+  "project": {
+    "id": "demo",
+    "title": "BARC Triplex Pump — Motor Package",
+    "subject": "motor"
+  },
+  "specification": {
+    "file": "BARC_Tender.pdf",
+    "title": "BARC Triplex Pump specification",
+    "pages": 25
+  },
+  "vendor": {
+    "name": "Apex Motors India Pvt. Ltd.",
+    "document": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+    "revision": "Rev 1"
+  },
+  "outcome": {
+    "code": "acceptable",
+    "label": "Acceptable for bid"
+  },
+  "distribution": {
+    "complies": 12,
+    "superior": 1
+  },
+  "requirements": [
+    {
+      "id": "R1",
+      "parameter": "motor_rated_output",
+      "category": "Electrical",
+      "requirement": "Motor kW rating: 110% of maximum pump kW requirement considering 120% of rated flow",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 2(b)",
+        "verbatim": "kW/ HP rating : Should be 110% of maximum kW/HP Requirement of the pump considering 120 % of the flow corresponding to rated discharge pressure."
+      },
+      "offered": "22 kW",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.1",
+        "verbatim": "Rated output: 22 kW at 415 V, 50 Hz, 4 pole, 1475 rpm (synchronous 1500 rpm)."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": "Assumption: pump maximum requirement ~19 kW → 1.1 × 19 ≈ 21 kW → 22 kW next standard rating"
+    },
+    {
+      "id": "R2",
+      "parameter": "efficiency_class",
+      "category": "Electrical",
+      "requirement": "Efficiency IE3 minimum",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 2(g)",
+        "verbatim": "Efficiency : IE3 minimum"
+      },
+      "offered": "IE4, FL eff. 93.3%",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.2",
+        "verbatim": "Efficiency class: IE4 (Super Premium Efficiency) as per IS 12615 / IEC 60034-30-1. Full load efficiency 93.3 percent."
+      },
+      "verdict": "superior",
+      "note": "IE4 exceeds IE3 minimum",
+      "assumption": null
+    },
+    {
+      "id": "R3",
+      "parameter": "enclosure_protection",
+      "category": "Mechanical/Construction",
+      "requirement": "TEFC enclosure, degree of protection IP55",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 4",
+        "verbatim": "Degree of protection : TEFC, IP-55"
+      },
+      "offered": "TEFC IP55",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.3",
+        "verbatim": "Enclosure: TEFC, degree of protection IP55 as per IS/IEC 60034-5."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R4",
+      "parameter": "terminal_box_protection",
+      "category": "Mechanical/Construction",
+      "requirement": "Terminal box protection equal to or better than IP66",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 19,
+        "clause": "Section B 4.6",
+        "verbatim": "Terminal boxes should be totally water proof and protection should be equal to or better than IP 66."
+      },
+      "offered": "IP66 cast iron",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.4",
+        "verbatim": "Terminal box: cast iron, degree of protection IP66, rotatable in steps of 90 degrees, positioned right hand side viewed from driving end."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R5",
+      "parameter": "insulation_temp_rise",
+      "category": "Thermal",
+      "requirement": "Class F insulation; temperature rise limited to Class B",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 19,
+        "clause": "Section B 4.5",
+        "verbatim": "Motor shall be provided with Class F insulation except when stated otherwise. However the temperature rise of windings should be limited to those for Class-B for normal operation."
+      },
+      "offered": "Class F / rise Class B",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.5",
+        "verbatim": "Insulation: Class F insulation system with temperature rise limited to Class B limits at rated output."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R6",
+      "parameter": "starting_current",
+      "category": "Electrical",
+      "requirement": "Starting current not to exceed 6× full load current (DOL)",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 9(c)",
+        "verbatim": "Maximum starting current : Not to exceed 6 times of the rated full load current under DOL starting"
+      },
+      "offered": "5.8 × FLC",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.6",
+        "verbatim": "Starting: direct on line (DOL). Starting current 5.8 times full load current."
+      },
+      "verdict": "complies",
+      "note": "5.8 ≤ 6.0",
+      "assumption": null
+    },
+    {
+      "id": "R7",
+      "parameter": "supply_variation",
+      "category": "Electrical",
+      "requirement": "415 V ± 10%; sustained combined voltage+frequency variation 10% (arithmetic addition)",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 17,
+        "clause": "Section B 3.1",
+        "verbatim": "Rated voltage and its variation 415 V ± 10% at 50 Hz. Sustained Combined variation of frequency and voltage (arithmetic addition) 10 %"
+      },
+      "offered": "Combined ±10% stated",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.7",
+        "verbatim": "Supply system: 415 V plus/minus 10 percent, 50 Hz plus/minus 5 percent, combined variation plus/minus 10 percent (absolute sum)."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R8",
+      "parameter": "design_ambient",
+      "category": "Thermal",
+      "requirement": "Suitable for ambient up to 50 °C",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 17,
+        "clause": "Section B 3.1",
+        "verbatim": "Ambient temperature at the location of motor 10 to 50 °C"
+      },
+      "offered": "50 °C",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.8",
+        "verbatim": "Design ambient temperature: 50 deg C, altitude up to 1000 m above MSL."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R9",
+      "parameter": "duty",
+      "category": "Operational",
+      "requirement": "S1 continuous duty",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 22,
+        "clause": "Annexure-II 6",
+        "verbatim": "Duty (whether any service Factor intended) : Yes, S1, Continuous"
+      },
+      "offered": "S1",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.9",
+        "verbatim": "Duty: S1 (continuous running duty)."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R10",
+      "parameter": "winding_thermostat",
+      "category": "Mechanical/Construction",
+      "requirement": "Stator winding thermostat, one per phase",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 5,
+        "clause": "Section A 3.7(A)",
+        "verbatim": "Thermostat on stator winding for protection against overheating in each phase."
+      },
+      "offered": "Thermostats, 1 per phase",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.14",
+        "verbatim": "Winding protection: stator winding fitted with thermostats, one per phase, wired to the auxiliary terminal box for connection to the purchaser control circuit."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R11",
+      "parameter": "bearing_type",
+      "category": "Mechanical/Construction",
+      "requirement": "Antifriction bearing type",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 15",
+        "verbatim": "Bearing type : antifriction"
+      },
+      "offered": "Antifriction ball bearings 6312/6309",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.11",
+        "verbatim": "Bearings: grease lubricated deep groove antifriction ball bearings, DE 6312 ZZ C3 and NDE 6309 ZZ C3."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R12",
+      "parameter": "vibration",
+      "category": "Operational",
+      "requirement": "Vibration limit as per ISO 10816",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 23,
+        "clause": "Annexure-II 16",
+        "verbatim": "Vibration limit : as per ISO 10816"
+      },
+      "offered": "ISO 10816-1 Zone A, 1.8 mm/s RMS",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.12",
+        "verbatim": "Vibration: vibration severity within Zone A limits as per ISO 10816-1. Measured vibration velocity 1.8 mm/s RMS at rated speed, no load."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    },
+    {
+      "id": "R13",
+      "parameter": "painting",
+      "category": "Mechanical/Construction",
+      "requirement": "One coat primer + two coats paint per industrial standard and site condition",
+      "requirementCitation": {
+        "file": "BARC_Tender.pdf",
+        "page": 20,
+        "clause": "Section B 5",
+        "verbatim": "treated with one coat of primer and finished with two coats of paint as per the industrial standard and as per the site condition."
+      },
+      "offered": "Epoxy primer + two coats epoxy, RAL 5012, 120 µm",
+      "offerCitation": {
+        "file": "Apex_Motors_Technical_Offer_AMX-225M-4.pdf",
+        "page": 1,
+        "clause": "2.13",
+        "verbatim": "Painting: surface treated with one coat of epoxy primer and finished with two coats of epoxy paint suitable for industrial site conditions, final shade RAL 5012 blue, total dry film thickness 120 microns minimum."
+      },
+      "verdict": "complies",
+      "note": null,
+      "assumption": null
+    }
+  ],
+  "signoff": "Reviewed by: ______ · SpecMatch surfaces evidence; the engineer signs the bid."
+}
